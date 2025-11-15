@@ -1,16 +1,16 @@
-## Hi there 👋
+## 👋 Hi there!
 
-<!--
-**harshaa097/harshaa097** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Harsha**, a curious student and a self-taught programmer who loves exploring how code works behind the scenes.
 
-Here are some ideas to get you started:
+### 🚀 About Me  
+- 🎓 I'm currently a **student** who enjoys learning new technologies every day.  
+- 💻 I love **coding**, building small projects, and experimenting with new ideas.  
+- 🌱 Right now, I'm learning more about **web development, GitHub, and real-world coding practices**.  
+- 🤝 I'm open to collaborating on simple and fun beginner-friendly projects.  
+- 🎯 My goal is to become better at programming and create projects that help people.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 How to reach me  
+- You can connect with me here on GitHub!
+
+### ⚡ Fun fact  
+- I break code 100 times… and still fix it with one missing semicolon 😄
