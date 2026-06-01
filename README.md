@@ -1,6 +1,6 @@
 ## 👋 Hi there!
 
-I'm **Harsha**, a curious student and a self-taught programmer who loves exploring how code works behind the scenes.
+I'm **Ashutosh Kumar**, a curious student and a self-taught programmer who loves exploring how code works behind the scenes.
 
 ### 🚀 About Me  
 - 🎓 I'm currently a **student** who enjoys learning new technologies every day.  
